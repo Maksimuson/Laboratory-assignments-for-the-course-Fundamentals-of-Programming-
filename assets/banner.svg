@@ -1,26 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Fundamentals of Programming - Laboratory assignments in C++">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Fundamentals of Programming - Laboratory assignments in C++. Red Building of Taras Shevchenko National University of Kyiv">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0b1220"/>
-      <stop offset="0.55" stop-color="#14306b"/>
-      <stop offset="1" stop-color="#3b2a86"/>
+      <stop offset="0.6" stop-color="#14306b"/>
+      <stop offset="1" stop-color="#2b2a7a"/>
     </linearGradient>
     <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#38bdf8"/>
       <stop offset="0.5" stop-color="#818cf8"/>
       <stop offset="1" stop-color="#f472b6"/>
     </linearGradient>
-    <radialGradient id="glow1" cx="0.15" cy="0.2" r="0.6">
-      <stop offset="0" stop-color="#38bdf8" stop-opacity="0.35"/>
+    <linearGradient id="red" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d03a40"/>
+      <stop offset="1" stop-color="#a11d25"/>
+    </linearGradient>
+    <linearGradient id="col" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#e9dcc8"/>
+      <stop offset="0.5" stop-color="#fff8ec"/>
+      <stop offset="1" stop-color="#d9c9b0"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="0.12" cy="0.15" r="0.55">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity="0.30"/>
       <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="glow2" cx="0.9" cy="0.9" r="0.6">
-      <stop offset="0" stop-color="#f472b6" stop-opacity="0.30"/>
-      <stop offset="1" stop-color="#f472b6" stop-opacity="0"/>
+    <radialGradient id="glow2" cx="0.74" cy="0.62" r="0.38">
+      <stop offset="0" stop-color="#ff5a64" stop-opacity="0.40"/>
+      <stop offset="1" stop-color="#ff5a64" stop-opacity="0"/>
     </radialGradient>
     <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
       <circle cx="2" cy="2" r="1.2" fill="#ffffff" fill-opacity="0.10"/>
     </pattern>
+    <g id="wr"><rect x="0" y="74" width="14" height="28" rx="2" fill="#2a0c0f"/><rect x="-2" y="72" width="18" height="3" fill="#f3e8d8"/><rect x="28" y="74" width="14" height="28" rx="2" fill="#2a0c0f"/><rect x="26" y="72" width="18" height="3" fill="#f3e8d8"/><rect x="56" y="74" width="14" height="28" rx="2" fill="#2a0c0f"/><rect x="54" y="72" width="18" height="3" fill="#f3e8d8"/><rect x="84" y="74" width="14" height="28" rx="2" fill="#2a0c0f"/><rect x="82" y="72" width="18" height="3" fill="#f3e8d8"/><rect x="112" y="74" width="14" height="28" rx="2" fill="#2a0c0f"/><rect x="110" y="72" width="18" height="3" fill="#f3e8d8"/></g>
+    <g id="cl"><rect x="162" y="64" width="12" height="122" fill="url(#col)"/><rect x="159" y="60" width="18" height="6" fill="#f3e8d8"/><rect x="159" y="182" width="18" height="5" fill="#f3e8d8"/></g>
     <clipPath id="card"><rect width="1200" height="320" rx="28"/></clipPath>
   </defs>
 
@@ -30,35 +41,38 @@
     <rect width="1200" height="320" fill="url(#glow1)"/>
     <rect width="1200" height="320" fill="url(#glow2)"/>
 
-    <g font-family="Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace" font-size="17" fill="#ffffff" fill-opacity="0.16">
-      <text x="36" y="70">#include &lt;iostream&gt;</text>
-      <text x="36" y="98">int main() {</text>
-      <text x="36" y="126">  int s = 0;</text>
-      <text x="36" y="154">  s += a[i];</text>
-      <text x="36" y="182">  return 0;</text>
-      <text x="36" y="210">}</text>
-    </g>
-    <g font-family="Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace" font-size="17" fill="#ffffff" fill-opacity="0.16" text-anchor="end">
-      <text x="1164" y="190">01001011 01001110</text>
-      <text x="1164" y="218">std::cout &lt;&lt; "Hello";</text>
-      <text x="1164" y="246">int* p = &amp;x;</text>
-      <text x="1164" y="274">while (true) { }</text>
+    <!-- Red Building (stylized) -->
+    <g transform="translate(676 66)">
+      <ellipse cx="240" cy="214" rx="270" ry="12" fill="#000000" fill-opacity="0.35"/>
+      <!-- main body -->
+      <rect x="0" y="62" width="480" height="128" fill="url(#red)"/>
+      <rect x="4" y="44" width="472" height="8" fill="#5b1a1d"/>
+      <rect x="0" y="52" width="480" height="10" fill="#f3e8d8"/>
+      <rect x="0" y="186" width="480" height="10" fill="#8b8d97"/>
+      <use href="#wr" x="16" y="0"/><use href="#wr" x="16" y="50"/>
+      <use href="#wr" x="342" y="0"/><use href="#wr" x="342" y="50"/>
+      <!-- portico -->
+      <rect x="152" y="64" width="176" height="122" fill="#7d1a20"/>
+      <polygon points="146,52 240,6 334,52" fill="#f3e8d8"/>
+      <polygon points="168,48 240,16 312,48" fill="#b5232b"/>
+      <circle cx="240" cy="36" r="7" fill="#f3e8d8"/>
+      <rect x="150" y="52" width="180" height="12" fill="#f3e8d8"/>
+      <rect x="178" y="92" width="10" height="36" rx="5" fill="#2a0c0f"/><rect x="208" y="92" width="10" height="36" rx="5" fill="#2a0c0f"/><rect x="268" y="92" width="10" height="36" rx="5" fill="#2a0c0f"/><rect x="298" y="92" width="10" height="36" rx="5" fill="#2a0c0f"/>
+      <use href="#cl" x="0"/><use href="#cl" x="30"/><use href="#cl" x="60"/><use href="#cl" x="90"/><use href="#cl" x="120"/><use href="#cl" x="150"/>
+      <path d="M236 186 V156 a7 7 0 0 1 14 0 V186 Z" fill="#2a0c0f"/>
+      <!-- steps -->
+      <rect x="138" y="196" width="204" height="6" fill="#cfc7bd"/>
+      <rect x="128" y="202" width="224" height="6" fill="#bdb5aa"/>
+      <rect x="118" y="208" width="244" height="6" fill="#a9a196"/>
     </g>
 
-    <g text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
-      <text x="600" y="64" font-size="15" letter-spacing="4" fill="#93c5fd" fill-opacity="0.95">TARAS SHEVCHENKO NATIONAL UNIVERSITY OF KYIV</text>
-      <text x="600" y="150" font-size="56" font-weight="800" fill="#ffffff">Fundamentals of Programming</text>
-      <rect x="470" y="172" width="260" height="5" rx="2.5" fill="url(#accent)"/>
-      <text x="600" y="226" font-size="28" font-weight="500" fill="#e0e7ff">Laboratory assignments in C++</text>
-    </g>
-
-    <g font-family="Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace" font-size="16" text-anchor="middle">
-      <rect x="386" y="256" width="120" height="32" rx="16" fill="#ffffff" fill-opacity="0.10" stroke="#93c5fd" stroke-opacity="0.5"/>
-      <text x="446" y="277" fill="#e0e7ff">C++17</text>
-      <rect x="520" y="256" width="150" height="32" rx="16" fill="#ffffff" fill-opacity="0.10" stroke="#a5b4fc" stroke-opacity="0.5"/>
-      <text x="595" y="277" fill="#e0e7ff">11 labs</text>
-      <rect x="684" y="256" width="130" height="32" rx="16" fill="#ffffff" fill-opacity="0.10" stroke="#f9a8d4" stroke-opacity="0.5"/>
-      <text x="749" y="277" fill="#e0e7ff">IPZ-13</text>
+    <!-- text -->
+    <g font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+      <text x="60" y="62" font-size="14" letter-spacing="3" fill="#93c5fd" fill-opacity="0.95">TARAS SHEVCHENKO NATIONAL UNIVERSITY OF KYIV</text>
+      <text x="60" y="132" font-size="62" font-weight="800" fill="#ffffff">Fundamentals</text>
+      <text x="60" y="198" font-size="62" font-weight="800" fill="#ffffff">of Programming</text>
+      <rect x="60" y="216" width="200" height="5" rx="2.5" fill="url(#accent)"/>
+      <text x="60" y="262" font-size="26" font-weight="500" fill="#e0e7ff">Laboratory assignments in C++</text>
     </g>
 
     <rect x="0" y="312" width="1200" height="8" fill="url(#accent)"/>
