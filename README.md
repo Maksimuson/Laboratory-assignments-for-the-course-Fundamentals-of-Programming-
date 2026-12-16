@@ -1,15 +1,6 @@
 <div align="center">
 
-<a href="https://knu.ua/en/">
-  <img src="https://knu.ua/img/photo/gerb.jpg" alt="Coat of arms of Taras Shevchenko National University of Kyiv" width="170">
-</a>
-
-# Fundamentals of Programming
-
-### Laboratory assignments in C++
-
-**Taras Shevchenko National University of Kyiv**
-*Utilitas, Honor et Gloria*
+<img src="assets/banner.svg" alt="Fundamentals of Programming - Laboratory assignments in C++" width="100%">
 
 <br>
 
