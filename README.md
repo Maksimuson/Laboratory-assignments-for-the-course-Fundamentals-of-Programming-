@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Fundamentals of Programming - Laboratory assignments in C++" width="100%">
+<img src="assets/banner-red-building.svg" alt="Fundamentals of Programming - Laboratory assignments in C++" width="100%">
 
 <br>
 
