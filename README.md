@@ -16,7 +16,7 @@
 
 ## 📖 About
 
-This repository contains my solutions to the laboratory assignments of the course **Fundamentals of Programming** (group IPZ-13). Every lab folder includes the C++ source code and, where available, a `task.md` file with the task description.
+This repository contains my solutions to the laboratory assignments of the course **Fundamentals of Programming** (group IPZ-13). Every lab folder includes the C++ source code and, where available, a `README.md` file with the task description.
 
 > ✅ **Completed.** All 11 laboratory assignments of the course are done; no further labs are planned.
 
@@ -54,7 +54,7 @@ This repository contains my solutions to the laboratory assignments of the cours
 ├── LAB. 02/
 ├── ...
 ├── LAB. 11/
-│   ├── task.md
+│   ├── README.md
 │   ├── Task 1.cpp
 │   └── Task 2.cpp
 ├── .gitignore
