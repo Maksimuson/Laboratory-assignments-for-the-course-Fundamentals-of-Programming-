@@ -32,15 +32,15 @@ This repository contains my solutions to the laboratory assignments of the cours
 
 | Lab | Topic | Tasks | Status |
 | :-: | ----- | :---: | :----: |
-| [**LAB. 1**](LAB.%201) | Basics: expression evaluation, triangle area | 2 | ✅ |
-| [**LAB. 2**](LAB.%202) | Branching: piecewise function, point in a square | 2 | ✅ |
-| [**LAB. 3**](LAB.%203) | Loops: sum of a double series | 1 | ✅ |
-| [**LAB. 4**](LAB.%204) | Loops: Taylor series, continued fraction | 2 | ✅ |
-| [**LAB. 5**](LAB.%205) | Recursion: Pascal's triangle, binary sequences | 2 | ✅ |
-| [**LAB. 6**](LAB.%206) | One-dimensional arrays: series, even-odd sort, polynomial division | 3 | ✅ |
-| [**LAB. 7**](LAB.%207) | Two-dimensional arrays: matrix operations, matrix algebra | 2 | ✅ |
-| [**LAB. 8**](LAB.%208) | Pointers: sparse matrix in CRS format | 1 | ✅ |
-| [**LAB. 9**](LAB.%209) | Strings: `string.h` operations, text processing | 2 | ✅ |
+| [**LAB. 01**](LAB.%2001) | Basics: expression evaluation, triangle area | 2 | ✅ |
+| [**LAB. 02**](LAB.%2002) | Branching: piecewise function, point in a square | 2 | ✅ |
+| [**LAB. 03**](LAB.%2003) | Loops: sum of a double series | 1 | ✅ |
+| [**LAB. 04**](LAB.%2004) | Loops: Taylor series, continued fraction | 2 | ✅ |
+| [**LAB. 05**](LAB.%2005) | Recursion: Pascal's triangle, binary sequences | 2 | ✅ |
+| [**LAB. 06**](LAB.%2006) | One-dimensional arrays: series, even-odd sort, polynomial division | 3 | ✅ |
+| [**LAB. 07**](LAB.%2007) | Two-dimensional arrays: matrix operations, matrix algebra | 2 | ✅ |
+| [**LAB. 08**](LAB.%2008) | Pointers: sparse matrix in CRS format | 1 | ✅ |
+| [**LAB. 09**](LAB.%2009) | Strings: `string.h` operations, text processing | 2 | ✅ |
 | [**LAB. 10**](LAB.%2010) | Structures: array of structures and queries | 1 | ✅ |
 | [**LAB. 11**](LAB.%2011) | Files: text and binary files | 2 | ✅ |
 
@@ -48,10 +48,10 @@ This repository contains my solutions to the laboratory assignments of the cours
 
 ```text
 .
-├── LAB. 1/
+├── LAB. 01/
 │   ├── Exercise 1.cpp
 │   └── Exercise 2.cpp
-├── LAB. 2/
+├── LAB. 02/
 ├── ...
 ├── LAB. 11/
 │   ├── task.md
@@ -66,7 +66,7 @@ This repository contains my solutions to the laboratory assignments of the cours
 The programs are written in C++ and developed in **Visual Studio**; any modern C++ compiler works for the portable labs. For example, with `g++`:
 
 ```bash
-g++ "LAB. 3/Exercise 1.cpp" -o exercise1
+g++ "LAB. 03/Exercise 1.cpp" -o exercise1
 ./exercise1
 ```
 
