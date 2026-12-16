@@ -8,7 +8,7 @@
 ![Visual Studio](https://img.shields.io/badge/Visual%20Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white)
 ![Labs](https://img.shields.io/badge/Labs-11-2ea44f?style=for-the-badge)
 ![Tasks](https://img.shields.io/badge/Tasks-20-blue?style=for-the-badge)
-![Status](https://img.shields.io/badge/Status-In%20progress-orange?style=for-the-badge)
+![Status](https://img.shields.io/badge/Status-Completed-2ea44f?style=for-the-badge)
 
 </div>
 
@@ -18,7 +18,7 @@
 
 This repository contains my solutions to the laboratory assignments of the course **Fundamentals of Programming** (group IPZ-13). Every lab folder includes the C++ source code and, where available, a `task.md` file with the task description.
 
-> 🚧 **Work in progress.** New labs are added as the course goes on.
+> ✅ **Completed.** All 11 laboratory assignments of the course are done; no further labs are planned.
 
 ## 📑 Table of contents
 
